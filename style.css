@@ -294,3 +294,8 @@ footer{padding:22px 0;background:var(--bg);color:var(--muted);font-size:.89rem}
 .role-collaboration{color:var(--muted);font-size:.94rem;line-height:1.65;margin-bottom:17px}
 @media(max-width:1050px){.contribution-grid{grid-template-columns:1fr}.contribution-card{padding:16px 20px}.outcome-card{padding:18px 17px}}
 @media(max-width:760px){.outcomes{padding:34px 0 38px}.outcomes-header{align-items:flex-start;flex-direction:column;gap:10px;margin-bottom:24px}.outcome-heading{align-items:flex-start;flex-direction:column;gap:2px}.outcome-grid{grid-template-columns:1fr;gap:9px}.outcome-card{padding:16px 18px}.outcome-value{min-height:0;font-size:2.55rem}.outcome-capability .outcome-value{font-size:1.6rem}.outcome-card h4{margin-top:5px}.outcome-group+.outcome-group{margin-top:25px}}
+/* Official university marks, displayed separately with each degree. */
+.university-logo{display:flex;align-items:center;justify-content:center;width:228px;max-width:100%;height:70px;padding:12px 10px;border-radius:8px;background:#fff;flex:0 1 228px;box-sizing:border-box}
+.university-logo img{display:block;width:100%;height:100%;object-fit:contain}
+.degree-top>span:last-child{text-align:right;flex-shrink:0}
+@media(max-width:520px){.degree-top{align-items:flex-start;flex-direction:column;gap:12px}.university-logo{flex:0 0 auto;width:228px;height:70px}.degree-top>span:last-child{text-align:left}}
