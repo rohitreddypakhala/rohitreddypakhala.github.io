@@ -69,8 +69,8 @@ nav a.current:after{content:"";height:2px;background:var(--accent);position:abso
 .bottom-right{bottom:6px;right:6px;border-width:0 2px 2px 0;border-radius:0 0 14px 0}
 .vertical-note{display:none}
 .impact{background:var(--deep);color:#fff}
-.impact-grid{display:grid;grid-template-columns:repeat(3,1fr);padding:30px 0;gap:0}
-.impact-item{border-right:1px solid #dce5ff2c;padding:0 34px;display:flex;flex-direction:column}
+.impact-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));padding:30px 0;gap:0}
+.impact-item{border-right:1px solid #dce5ff2c;padding:0 22px;display:flex;flex-direction:column}
 .impact-item:first-child{padding-left:0}
 .impact-item:last-child{border:0}
 .impact-item strong{font-size:3.3rem;font-weight:750;letter-spacing:-.06em;line-height:1.2;font-variant-numeric:tabular-nums}
@@ -192,6 +192,13 @@ footer{padding:22px 0;background:var(--bg);color:var(--muted);font-size:.89rem}
  .project-content{padding:20px}
  .project-image{height:185px}
  .skill-card{padding:23px}
+}
+@media(min-width:701px) and (max-width:1000px){
+ .impact-grid{grid-template-columns:repeat(6,minmax(0,1fr));row-gap:22px}
+ .impact-item{grid-column:span 2;padding:0 20px}
+ .impact-item:nth-child(3){border-right:0}
+ .impact-item:nth-child(n+4){grid-column:span 3;padding-top:16px;border-top:1px solid #dce5ff2c}
+ .impact-item:nth-child(4){padding-left:0}
 }
 @media(max-width:900px){
  .hero{grid-template-columns:1.2fr .8fr;gap:32px}
