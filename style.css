@@ -305,3 +305,6 @@ footer{padding:22px 0;background:var(--bg);color:var(--muted);font-size:.89rem}
 @media(max-width:1120px){nav{gap:16px}}
 @media(max-width:760px){.research-feature{grid-template-columns:1fr;padding:18px;gap:18px}.research-copy{padding:0}.research-demo{order:2}.research-gallery{order:3}.research-links .button{white-space:normal}.research-hero img{aspect-ratio:3/2}}
 @media(max-width:400px){.research-gallery{gap:8px}.research-feature figcaption{font-size:.72rem;padding:8px}.research-links .button{padding:12px 15px}}
+
+/* Let the responsive aspect ratios override intrinsic HTML image dimensions. */
+.research-hero img,.research-gallery img{height:auto}
